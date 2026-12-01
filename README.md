@@ -1,84 +1,84 @@
 # Dimitrios Anastasiou
 
-Aspiring SOC Analyst based in Zurich, Switzerland 🇨🇭  
-Focused on Blue Team operations, threat detection, and digital forensics.
+**Junior SOC Analyst — Blue Team · Threat Detection · DFIR**
+Neuenhof (Aargau), Switzerland · EU citizen, B permit
 
-I am developing hands-on SOC skills through TryHackMe SOC Level 1 labs and structured Security+ study, with practical experience in SIEM investigations, log analysis, and incident response workflows.
+Career changer: in hospitality since 2008, in security operations since 2024. I build,
+document and publish my own detection and triage work so that it can be checked rather
+than only claimed.
 
----
+Looking for an entry-level SOC Analyst / Blue Team role in Switzerland. Comfortable with
+shift, evening and weekend work in 24/7 operations.
 
-## SOC & Blue Team Skills
-
-- SIEM investigation (Splunk)
-- Windows Event Log analysis (4624, 4625, 7045, 4104, etc)
-- Sysmon telemetry analysis
-- Network traffic analysis (Wireshark, Zeek)
-- Threat detection & alert triage
-- Incident investigation workflow
-- Persistence & lateral movement detection
-- MITRE ATT&CK mapping
-- DFIR basics (memory & disk artefacts)
-
----
-
-## Security+ Knowledge Applied
-
-- Threats, attacks, and vulnerabilities
-- Security controls (preventive, detective, corrective)
-- Identity & access management concepts
-- Network security architecture
-- Endpoint security & monitoring
-- Incident response lifecycle
-- Vulnerability scanning & management
-- Risk and security operations fundamentals
-
----
-
-## Hands-On Labs
-
-- Splunk BOTS v2 attack investigation
-- SOC alert triage scenarios
-- Log correlation & detection queries
-- Windows host compromise analysis
-- Persistence via scheduled tasks
-- Authentication attack analysis
-- Memory artefact analysis (Volatility)
-
----
-
-## Tools & Technologies
-
-- Splunk
-- Sysmon
-- Zeek
-- Volatility
-- Wireshark
-- Elastic (basic)
-- Windows & Linux logs
-
-
----
-
-## Education
-
-- Bachelor Computer Science University EAP Greece (in progress) goal to achieve 2028
-  
 ---
 
 ## Certifications
 
-- CompTIA Security+ (in progress) Goal to achieve April
-- BTL1 (in progress) Goal to Achieve Juny
-- TryHackMe SOC Level 1 Path
+| Certification | Issuer | Date |
+|---|---|---|
+| CompTIA Security+ | CompTIA | October 2026 |
+| Blue Team Level 1 (BTL1) | Security Blue Team | April 2025 |
+| Google IT Support | Coursera / Google | 2025 |
+| TryHackMe SOC Level 1 Path | TryHackMe | ongoing |
+
+**Education:** BSc Computer Science, Hellenic Open University (EAP), Greece — part-time,
+since October 2025, expected 2028.
 
 ---
 
-## Goal
+## Projects
 
-Entry-level SOC Analyst / Blue Team role in Switzerland.
+### AEGIS — SOC triage and threat intelligence platform
+**→ [github.com/jimmaks09/Agent-Soc-Triage](https://github.com/jimmaks09/Agent-Soc-Triage)**
+
+A local-first platform I built for alert triage, IOC enrichment and case management.
+
+- Detection engine with ~40 rules plus 16 custom YAML hunting rules, including Sigma conversion
+- Connectors for Splunk and Elastic
+- Automated IOC enrichment via VirusTotal, AbuseIPDB, URLhaus, ThreatFox, MalwareBazaar and Shodan
+- PCAP analysis with Scapy, MITRE ATT&CK heatmap, attack chain visualiser
+- Report generation in JSON, Excel, Markdown and PDF
+- Built with Python and Streamlit
+
+### Splunk BOTS v2 — full attack chain investigation
+**→ [`/BotsV2`](./BotsV2) in this repository**
+
+Investigation of a compromised Windows host, broken into nine phases, each in its own folder:
+
+1. Initial Reconnaissance
+2. Brute Force Authentication Attack
+3. Privileged Logon Confirmation
+4. Post-Authentication Remote Execution
+5. Lateral Movement
+6. Persistence
+7. Defense Evasion
+8. Discovery
+9. Exfiltration
+
+[`Case-Overview.md`](./BotsV2/Case-Overview.md) summarises the case and
+[`MITRE ATT&CK.md`](./BotsV2/MITRE%20ATT&CK.md) maps the observed techniques to the framework.
+
+### Home Lab — detection engineering
+Isolated Windows domain with Sysmon telemetry forwarded to Splunk. I simulate attack
+techniques, analyse the resulting event traces (4624, 4625, 7045, 4104) and write my own
+searches, including tuning to reduce false positives.
 
 ---
 
-## Connect
+## Skills
 
-LinkedIn: https://www.linkedin.com/in/dimitrios-anastasiou1
+**SIEM & detection** — Splunk, Elastic, Microsoft Sentinel, Microsoft Defender XDR, KQL,
+Sigma and YAML detection rules, MITRE ATT&CK mapping, alert triage and escalation
+
+**Forensics & network** — Volatility (memory), Autopsy (disk), Wireshark, Zeek, PCAP analysis
+
+**Platforms & code** — Windows event logs, Sysmon, Linux / Bash, Python, SQLite
+
+**Languages** — Greek (native), German (B2), English (B2–C1), Italian and Albanian (basic)
+
+---
+
+## Contact
+
+- LinkedIn: [dimitrios-anastasiou1](https://www.linkedin.com/in/dimitrios-anastasiou1/)
+- TryHackMe: [jimmaks09](https://tryhackme.com/p/jimmaks09)
