@@ -17,7 +17,7 @@ shift, evening and weekend work in 24/7 operations.
 | Certification | Issuer | Date |
 |---|---|---|
 | CompTIA Security+ | CompTIA | October 2026 |
-| Blue Team Level 1 (BTL1) | Security Blue Team | April 2025 |
+| Blue Team Level 1 (BTL1) | Security Blue Team | April 2026 |
 | Google IT Support | Coursera / Google | 2025 |
 | TryHackMe SOC Level 1 Path | TryHackMe | August 2025 |
 
